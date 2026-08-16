@@ -1,0 +1,45 @@
+{
+  "name": "hpm",
+  "version": "0.1.0",
+  "description": "A modern JavaScript package manager combining npm UX with pnpm/Yarn architecture (hard-link-based content-addressable store)",
+  "type": "module",
+  "bin": {
+    "hpm": "./bin/hpm.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test --test-concurrency=2 tests/**/*.test.js"
+  },
+  "license": "MIT",
+  "author": "Abdelrahman Ayman",
+  "homepage": "https://github.com/YOUR_USERNAME/hpm#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/hpm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/hpm/issues"
+  },
+  "keywords": [
+    "package-manager",
+    "npm",
+    "pnpm",
+    "yarn",
+    "javascript",
+    "nodejs",
+    "cli",
+    "hard-link",
+    "content-addressable-store"
+  ],
+  "dependencies": {
+    "chalk": "^6.0.0",
+    "cli-progress": "^3.12.0",
+    "commander": "^15.0.0",
+    "semver": "^7.8.5",
+    "ssri": "^14.0.0",
+    "tar": "^7.5.22",
+    "yaml": "^2.9.0"
+  }
+}
